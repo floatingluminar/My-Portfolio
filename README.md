@@ -74,9 +74,9 @@ The portfolio is built, tested, and deployed for public access.
 
 ## ✧ Connect With Me
 
-- **Portfolio:** YOUR_LIVE_WEBSITE_URL
-- **GitHub:** YOUR_GITHUB_PROFILE_URL
-- **LinkedIn:** YOUR_LINKEDIN_PROFILE_URL
+- **Portfolio:** https://my-portfolio-bay-eta-29.vercel.app/
+- **GitHub:** https://github.com/floatingluminar
+- **LinkedIn:** https://www.linkedin.com/in/gargi--sarkar/
 
 ---
 

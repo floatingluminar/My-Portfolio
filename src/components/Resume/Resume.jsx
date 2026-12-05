@@ -10,9 +10,9 @@ const Resume = () => {
           <div className="section-meta-row">
             <span className="section-number">N° 08</span>
             <span className="section-divider">/</span>
-            <span className="section-label">Curriculum Vitae</span>
+            <span className="section-label">Career Highlights</span>
           </div>
-          <h2 className="section-title">Professional Dossier</h2>
+          <h2 className="section-title">Curriculum Vitae</h2>
           <p className="section-subtitle">
             Comprehensive overview of engineering experience, verified credentials, and competencies.
           </p>

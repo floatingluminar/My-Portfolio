@@ -1,16 +1,87 @@
-# React + Vite
+# ✦ My Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, sleek and interactive developer portfolio designed to showcase my skills, projects, and journey in technology.
 
-Currently, two official plugins are available:
+Built with **React and Vite**, this portfolio combines a refined emerald-green aesthetic, subtle glassmorphism, custom design elements, and smooth interactions to create a distinctive digital experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ◈ Preview
 
-## React Compiler
+A minimal yet expressive interface featuring:
+- Deep emerald and forest-green backgrounds
+- Elegant gold accents and borders
+- Glassmorphism-inspired components
+- Smooth transitions and interactive elements
+- Clean, responsive layouts
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✦ Tech Stack
 
-## Expanding the Oxlint configuration
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development and build tool |
+| CSS3 | Styling and animations |
+| Lucide | Icons |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## ◈ Features
+
+- **About Me** – A brief introduction and professional journey.
+- **Skills & Technologies** – Technologies and tools I work with.
+- **Projects** – A showcase of my development projects.
+- **Experience & Education** – My academic and technical background.
+- **Contact** – Ways to connect and collaborate.
+- **Responsive Design** – Optimized for different screen sizes.
+- **Modern UI** – Custom styling with subtle animations and interactions.
+
+## ⚡ Getting Started
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Build for production**
+
+```bash
+npm run build
+```
+
+## ◈ Project Status
+
+**Tested & Deployed**
+
+The portfolio is built, tested, and deployed for public access.
+
+## ✧ Connect With Me
+
+- **Portfolio:** YOUR_LIVE_WEBSITE_URL
+- **GitHub:** YOUR_GITHUB_PROFILE_URL
+- **LinkedIn:** YOUR_LINKEDIN_PROFILE_URL
+
+---
+
+<p align="center">
+  Designed & Developed with curiosity and creativity.
+  <br/>
+  <b>© 2026 Gargi Sarkar</b>
+</p>

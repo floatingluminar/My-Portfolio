@@ -162,7 +162,7 @@ export const skillsData = [
 
 export const projectsData = [
   {
-    title: "Placement-Management-System",
+    title: "CampusConnect",
     description:
       "A responsive campus placement management platform streamlining student registrations, recruiter opportunities, application tracking, and placement activities with role-based access.",
     techStack: ["JSP", "Java Servlets", "JavaScript", "CSS", "MySQL"],
